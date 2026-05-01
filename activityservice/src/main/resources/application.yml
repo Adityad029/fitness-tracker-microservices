@@ -1,0 +1,28 @@
+spring:
+  application:
+     name: activity-service
+  config:
+    import: configserver:http://localhost:8888
+
+#spring:
+#  application:
+#    name: activity-service
+#
+#  config:
+#    import: optional:configserver:http://localhost:8888
+#
+#  cloud:
+#    config:
+#      name: activity-service
+
+#spring:
+#  application:
+#    name: activity-service
+#
+#  data:
+#    mongodb:
+#      uri: mongodb://localhost:27017/aiactivityfitness
+#
+#  config:
+#    import: optional:configserver:http://localhost:8888
+
